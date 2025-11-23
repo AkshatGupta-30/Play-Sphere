@@ -15,7 +15,7 @@ PlaySphere is a feature-rich mobile application that allows gamers to:
 
 ## 🖼️ Images
 
-| Login Scree | Home Screen | Drawer | Game Details | Game Details |
+| Login Screen | Home Screen | Drawer | Game Details | Game Details |
 | --- | --- | --- | --- | --- |
 | <img src="https://github.com/AkshatGKMit/PlaySphere/blob/main/screenshots/login.jpg?raw=true" alt="Login Screen" height="300"> | <img src="https://github.com/AkshatGKMit/PlaySphere/blob/main/screenshots/home-screen.jpg?raw=true" alt="Home Screen" height="300" width="135"> | <img src="https://github.com/AkshatGKMit/PlaySphere/blob/main/screenshots/drawer.jpg?raw=true" alt="Drawer" height="300" width="135"> | <img src="https://github.com/AkshatGKMit/PlaySphere/blob/main/screenshots/game-details.jpg?raw=true" alt="Game Details" height="300" width="135"> | <img src="https://github.com/AkshatGKMit/PlaySphere/blob/main/screenshots/game-details-video.jpg?raw=true" alt="Game Details Screen" height="300" width="135"> |
 
